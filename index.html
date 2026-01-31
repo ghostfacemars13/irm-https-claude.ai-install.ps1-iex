@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparateur de Prix - Grande Distribution</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🛒 Comparateur de Prix</h1>
+            <p>Comparez les prix des grandes surfaces en un clic</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Rechercher un produit (ex: lait, pain, pâtes...)">
+                <button id="searchBtn">Rechercher</button>
+            </div>
+            <div class="filters">
+                <label>Catégorie:</label>
+                <select id="categoryFilter">
+                    <option value="all">Toutes les catégories</option>
+                    <option value="epicerie">Épicerie</option>
+                    <option value="frais">Produits frais</option>
+                    <option value="boissons">Boissons</option>
+                    <option value="hygiene">Hygiène</option>
+                    <option value="surgeles">Surgelés</option>
+                </select>
+                <label>Trier par:</label>
+                <select id="sortFilter">
+                    <option value="price-asc">Prix croissant</option>
+                    <option value="price-desc">Prix décroissant</option>
+                    <option value="name">Nom</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="stores-legend">
+            <h3>Magasins comparés:</h3>
+            <div class="stores-list">
+                <span class="store-badge carrefour">Carrefour</span>
+                <span class="store-badge leclerc">E.Leclerc</span>
+                <span class="store-badge auchan">Auchan</span>
+                <span class="store-badge intermarche">Intermarché</span>
+                <span class="store-badge lidl">Lidl</span>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div id="resultsCount" class="results-count"></div>
+            <div id="productGrid" class="product-grid">
+                <!-- Products will be inserted here -->
+            </div>
+        </section>
+
+        <section class="cart-section">
+            <h2>🧺 Mon Panier de Comparaison</h2>
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Votre panier est vide. Ajoutez des produits pour comparer.</p>
+            </div>
+            <div id="cartSummary" class="cart-summary" style="display: none;">
+                <h3>Récapitulatif par magasin:</h3>
+                <div id="storeTotals" class="store-totals"></div>
+                <div id="bestDeal" class="best-deal"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Comparateur de Prix - Grande Distribution</p>
+            <p class="disclaimer">Les prix affichés sont donnés à titre indicatif et peuvent varier selon les magasins.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
